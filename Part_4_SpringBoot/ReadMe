@@ -1,0 +1,4 @@
+- Before running the application 
+	1. Change the username and password according to your local Mysql DB in application.properties file
+	2. Then Connect to your MySql DB and Create the Database -> "create database School;"
+	
